@@ -1,2 +1,2 @@
 - [Home](https://github.com/TUIlmenauCode/Club-News-App-API/wiki/)
-- [Home](https://github.com/TUIlmenauCode/Club-News-App-API/wiki/v1)
+- [api V1](https://github.com/TUIlmenauCode/Club-News-App-API/wiki/v1)
